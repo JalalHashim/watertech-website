@@ -1,0 +1,8 @@
+.env
+*.keystore
+*.apk
+*.ipa
+build/
+.dart_tool/
+node_modules/
+.DS_Store
